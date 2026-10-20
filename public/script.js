@@ -4,6 +4,20 @@ const toCurrency = document.getElementById("toCurrency");
 const convertButton = document.getElementById("convertButton");
 const result = document.getElementById("result");
 const error = document.getElementById("error");
+const swapButton = document.getElementById("swapButton");
+
+
+
+
+swapButton.addEventListener("click", function () {
+    const previousFrom = fromCurrency.value;
+
+    fromCurrency.value = toCurrency.value;
+    toCurrency.value = previousFrom;
+
+    result.textContent = "";
+    error.textContent = "";
+});
 
 convertButton.addEventListener("click", async function () {
     const amount = amountInput.value.trim();

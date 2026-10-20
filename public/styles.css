@@ -103,6 +103,23 @@ footer {
     color: #64748b;
 }
 
+
+.swap-button {
+    display: block;
+    margin: 12px 0;
+    padding: 8px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #1e293b;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.swap-button:hover {
+    background-color: #f1f5f9;
+}
+
 @media (max-width: 480px) {
     .converter {
         padding: 20px;
