@@ -68,6 +68,8 @@ currencyConverter/
 ├── package-lock.json
 ├── server.js
 └── README.md
+├── AI_LOG.md
+└── REFLECTION.md
 
 
 

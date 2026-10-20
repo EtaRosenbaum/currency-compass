@@ -10,9 +10,6 @@ const API_KEY = process.env.API_NINJAS_KEY;
 
 app.use(express.static(path.join(__dirname, "public")));
 
-app.get("/api/health", (req, res) => {
-    res.json({ status: "ok" });
-});
 
 app.get("/api/convert", async (req, res) => {
     const { amount, from, to } = req.query;
