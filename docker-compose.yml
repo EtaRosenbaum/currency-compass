@@ -1,0 +1,20 @@
+services:
+  currency-compass:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: currency-compass:1.0
+    container_name: currency-compass-compose
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    environment:
+      PORT: "3000"
+    restart: unless-stopped
+    networks:
+      - currency-network
+
+networks:
+  currency-network:
+    driver: bridge
