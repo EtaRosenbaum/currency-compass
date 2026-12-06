@@ -5,10 +5,15 @@
     "main": "server.js",
     "scripts": {
         "start": "node server.js",
-        "dev": "node --watch server.js"
+        "dev": "node --watch server.js",
+        "lint": "eslint .",
+        "test": "node --test"
     },
     "dependencies": {
         "dotenv": "^16.4.7",
         "express": "^4.21.2"
+    },
+    "devDependencies": {
+        "eslint": "^10.16.0"
     }
 }
