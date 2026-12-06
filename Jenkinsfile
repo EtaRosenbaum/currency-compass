@@ -15,7 +15,7 @@ pipeline {
 
         stage('Build') {
             steps {
-                sh 'docker build -t currency-compass:latest .'
+                sh 'npm run build --if-present'
             }
         }
 
