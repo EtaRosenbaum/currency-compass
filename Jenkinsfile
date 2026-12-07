@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -8,20 +9,20 @@ pipeline {
     stages {
         stage('Lint') {
             steps {
-                sh 'npm ci'
-                sh 'npm run lint'
+                bat 'npm ci'
+                bat 'npm run lint'
             }
         }
 
         stage('Build') {
             steps {
-                sh 'npm run build --if-present'
+                bat 'npm run build'
             }
         }
 
         stage('Test') {
             steps {
-                sh 'npm test'
+                bat 'npm test'
             }
         }
     }
