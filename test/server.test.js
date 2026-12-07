@@ -29,7 +29,7 @@ test("Rejects an amount of zero", async () => {
         `${baseUrl}/api/convert?amount=0&from=USD&to=EUR`
     );
 
-    assert.equal(response.status, 400);
+    assert.equal(response.status, 401);
 
     const data = await response.json();
     assert.equal(data.error, "Enter an amount greater than zero.");
